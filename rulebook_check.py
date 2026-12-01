@@ -83,6 +83,14 @@ CATEGORIES = {
     "ENG": "Engineering ethics",
     "IP": "Painting & IP",
     "UNI": "Student unions",
+    "GDPR": "EU GDPR",
+    "CAP": "Canadian privacy",
+    "AUS": "Australian privacy",
+    "USP": "US privacy",
+    "GLB": "Other global privacy",
+    "AIR": "AI & automated decisions",
+    "SEC": "Data security",
+    "INT": "International conduct",
 }
 LEVELS = {"\U0001F534": "critical", "\U0001F7E0": "legal/financial", "\U0001F7E1": "good practice"}
 
